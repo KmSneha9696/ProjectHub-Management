@@ -1,0 +1,9 @@
+@echo off
+echo Cleaning up existing processes on port 8000...
+for /f "tokens=5" %%a in ('netstat -aon ^| findstr :8000') do taskkill /f /pid %%a >nul 2>&1
+
+echo Waiting for cleanup...
+timeout /t 2 /nobreak >nul
+
+echo Starting server...
+npm run dev
