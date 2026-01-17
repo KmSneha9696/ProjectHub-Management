@@ -139,22 +139,13 @@ node test-project.js
 
 ## 🔒 Demo Login Credentials
 
-After setting up your database and running the seed script, you can use these demo accounts to explore the application:
+After setting up your database and running the seed script, use this admin account to get started:
 
 ### Admin Account (Full Access)
 - **Email:** `admin@projecthub.com`
 - **Password:** `Admin@123`
-- **Permissions:** Can manage users, projects, tasks, and team members
 
-### Manager Account (Project & Task Management)
-- **Email:** `manager@projecthub.com`
-- **Password:** `Manager@123`
-- **Permissions:** Can manage projects and tasks, view team members
-
-### User Account (Limited Access)
-- **Email:** `user@projecthub.com`
-- **Password:** `User@123`
-- **Permissions:** Can view assigned projects and tasks, update own tasks
+**Note:** Once logged in as admin, you can create additional users and managers through the Team Management section.
 
 ### How to Set Up Demo Users:
 ```bash
