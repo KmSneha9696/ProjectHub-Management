@@ -17,6 +17,7 @@ A comprehensive full-stack project management system built with Node.js, Express
 ## 🚀 Quick Start
 
 ### Option 1: Use the Startup Script (Recommended)
+
 ```bash
 # Run this command in the project root directory
 start-project.bat
@@ -25,6 +26,7 @@ start-project.bat
 ### Option 2: Manual Setup
 
 #### Backend Setup
+
 ```bash
 cd backend
 npm install
@@ -32,6 +34,7 @@ npm run dev
 ```
 
 #### Frontend Setup
+
 ```bash
 cd frontend
 npm install
@@ -51,6 +54,7 @@ npm run dev
 ## 🔧 Configuration
 
 ### Backend (.env file)
+
 ```
 MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret_key
@@ -59,6 +63,7 @@ NODE_ENV=development
 ```
 
 ### Frontend (.env.local file)
+
 ```
 NEXT_PUBLIC_API_URL=http://localhost:8000
 ```
@@ -66,12 +71,14 @@ NEXT_PUBLIC_API_URL=http://localhost:8000
 ## 🌐 API Endpoints
 
 ### Authentication
+
 - `POST /api/auth/login` - User login
 - `POST /api/auth/signup` - User registration
 - `POST /api/auth/forgot-password` - Forgot password
 - `POST /api/auth/reset-password/:token` - Reset password
 
 ### Projects
+
 - `GET /api/projects` - Get all projects
 - `GET /api/projects/:id` - Get project by ID
 - `POST /api/projects` - Create new project (Admin/Manager)
@@ -79,6 +86,7 @@ NEXT_PUBLIC_API_URL=http://localhost:8000
 - `DELETE /api/projects/:id` - Delete project (Admin/Manager)
 
 ### Tasks
+
 - `GET /api/tasks` - Get all tasks
 - `GET /api/tasks/:id` - Get task by ID
 - `POST /api/tasks` - Create new task (Admin/Manager)
@@ -86,6 +94,7 @@ NEXT_PUBLIC_API_URL=http://localhost:8000
 - `DELETE /api/tasks/:id` - Delete task (Admin/Manager)
 
 ### Users/Team
+
 - `GET /api/users` - Get all users (Admin/Manager)
 - `GET /api/users/:id` - Get user by ID
 - `POST /api/users` - Create new user (Admin)
@@ -95,16 +104,19 @@ NEXT_PUBLIC_API_URL=http://localhost:8000
 ## 👥 User Roles
 
 ### Admin
+
 - Full access to all features
 - Can manage users, projects, and tasks
 - Can create/delete other users
 
 ### Manager
+
 - Can manage projects and tasks
 - Can view and manage team members
 - Cannot create/delete admin users
 
 ### User
+
 - Can view assigned projects and tasks
 - Can update own tasks
 - Limited access to system features
@@ -112,6 +124,7 @@ NEXT_PUBLIC_API_URL=http://localhost:8000
 ## 🧪 Testing
 
 Run the API test script:
+
 ```bash
 node test-project.js
 ```
@@ -124,9 +137,30 @@ node test-project.js
 - `/dashboard/tasks` - Task management
 - `/dashboard/team` - Team management (Admin/Manager only)
 
-## 🔒 Default Credentials
+## 🔒 Demo Login Credentials
 
-Check the `USER_CREDENTIALS.md` file for default login credentials.
+After setting up your database and running the seed script, you can use these demo accounts to explore the application:
+
+### Admin Account (Full Access)
+- **Email:** `admin@projecthub.com`
+- **Password:** `Admin@123`
+- **Permissions:** Can manage users, projects, tasks, and team members
+
+### Manager Account (Project & Task Management)
+- **Email:** `manager@projecthub.com`
+- **Password:** `Manager@123`
+- **Permissions:** Can manage projects and tasks, view team members
+
+### User Account (Limited Access)
+- **Email:** `user@projecthub.com`
+- **Password:** `User@123`
+- **Permissions:** Can view assigned projects and tasks, update own tasks
+
+### How to Set Up Demo Users:
+```bash
+cd backend
+node scripts/seedUsers.js
+```
 
 ## 🛠️ Troubleshooting
 
@@ -149,6 +183,7 @@ Check the `USER_CREDENTIALS.md` file for default login credentials.
    - Check JWT_SECRET in .env file
 
 ### Logs
+
 - Backend logs are displayed in the console
 - Check browser console for frontend errors
 
