@@ -142,12 +142,14 @@ node test-project.js
 After setting up your database and running the seed script, use this admin account to get started:
 
 ### Admin Account (Full Access)
+
 - **Email:** `admin@projecthub.com`
 - **Password:** `Admin@123`
 
 **Note:** Once logged in as admin, you can create additional users and managers through the Team Management section.
 
 ### How to Set Up Demo Users:
+
 ```bash
 cd backend
 node scripts/seedUsers.js
